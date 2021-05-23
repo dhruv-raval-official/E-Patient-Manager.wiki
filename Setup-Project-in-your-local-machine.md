@@ -6,7 +6,7 @@ To set up E-Patient-Manager in the local machine you need to first clone the cod
 - Visual studio code [Download](https://code.visualstudio.com/download)
 - Xampp server [Download](https://www.apachefriends.org/download.html)
 
-After Installation of the above-mentioned software, clone code in Visual studio code and then open xampp server. 
+After Installation of the above-mentioned software, [Clone code](https://docs.microsoft.com/en-us/azure/developer/javascript/how-to/with-visual-studio-code/clone-github-repository#:~:text=Use%20command%20palette%20to%20clone%20repository,-To%20get%20started&text=At%20the%20command%20palette%20prompt,want%20to%20clone%20the%20project.) in Visual studio code and then open xampp server. 
 
 ![xampp](https://locallhost.me/assets/img/pages/xampp.jpg)
 
